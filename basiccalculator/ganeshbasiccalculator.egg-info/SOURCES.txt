@@ -1,0 +1,8 @@
+LICENCE.txt
+MANIFEST.in
+README.txt
+setup.py
+ganeshbasiccalculator.egg-info/PKG-INFO
+ganeshbasiccalculator.egg-info/SOURCES.txt
+ganeshbasiccalculator.egg-info/dependency_links.txt
+ganeshbasiccalculator.egg-info/top_level.txt

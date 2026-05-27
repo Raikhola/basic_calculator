@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: ganeshbasiccalculator
+Version: 0.0.1
+Summary: A very basic calculator
+Home-page: 
+Author: ganesh singh raikhola
+Author-email: raikhola16@gmail.com
+License: MIT
+Keywords: calculator
+Classifier: Development Status :: 5 - Production/Stable
+Classifier: Intended Audience :: Education
+Classifier: Operating System :: Microsoft :: Windows :: Windows 10
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+License-File: LICENCE.txt
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: keywords
+Dynamic: license
+Dynamic: license-file
+Dynamic: summary
